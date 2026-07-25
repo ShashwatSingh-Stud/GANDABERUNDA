@@ -4,4 +4,6 @@ __pycache__/
 *.pyc
 *.db
 *.pkl
+!models/*.pkl
+!models/**/*.pkl
 *.joblib
