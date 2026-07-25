@@ -1,0 +1,9 @@
+pandas
+scikit-learn
+faker
+joblib
+python-dotenv
+shap
+fastapi
+uvicorn
+groq
